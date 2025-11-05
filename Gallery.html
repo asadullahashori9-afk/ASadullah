@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Afghanistan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #bbb9b9;
+        }
+
+        header {
+            background-color: #1e90ff;
+            color: white;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        nav ul li {
+            margin-right: 20px;
+            position: relative;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav ul li ul {
+            display: none;
+            position: absolute;
+            top: 30px;
+            left: 0;
+            background-color: #1e90ff;
+            padding: 10px;
+            list-style-type: none;
+        }
+
+        nav ul li:hover ul {
+            display: block;
+        }
+
+        marquee img {
+            width: 250px;
+            height: 200px;
+            border:5px #ffffff solid ;
+            border-radius:5%;
+          
+
+        }
+
+        section {
+            margin: 20px;
+        }
+
+        .provinces-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .province {
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .province img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .province h3 {
+            background-color: #1e90ff;
+            color: white;
+            margin: 0;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .province p {
+            padding: 10px;
+            text-align: justify;
+        }
+
+        footer {
+            background-color: #1e90ff;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        /* Inline form styling */
+        .contact-form {
+            background-color: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            max-width: 1000px;
+            margin: 20px auto;
+            color: #333;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .contact-form label {
+            margin: 5px 10px;
+            flex: 1 1 150px;
+            text-align: right;
+        }
+
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            flex: 1 1 300px;
+            padding: 8px;
+            margin: 5px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        .contact-form button {
+            background-color: #1e90ff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            flex: 1 1 100px;
+            margin-top: 10px;
+        }
+
+        .contact-form button:hover {
+            background-color: #0077cc;
+        }
+
+        .contact-form textarea {
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header with background color and margin -->
+    <header>
+        <h1>Welcome to the Provinces of Afghanistan</h1>
+
+        <!-- Navigation with Dropdown -->
+     
+    </header>
+
+    <!-- Marquee Image -->
+    
+
+    <!-- Section with Information about Afghanistan's Provinces -->
+    <section>
+        <h2> <a href="index.html" >Home</a></h2>
+       
+
+        <div class="provinces-container">
+
+            <!-- Province: Kabul -->
+            <div class="province" id="kabul">
+                <img src="Image/Herat.jpg" alt="Kabul">
+                <h3>Kabul</h3>
+                <p>Kabul is the capital and largest city of Afghanistan. It is the political, cultural, and economic center of the country.</p>
+            </div>
+
+            <!-- Province: Herat -->
+            <div class="province" id="herat">
+                <img src="Image/Kabul.jpg" alt="Herat">
+                <h3>Herat</h3>
+                <p>Herat is a historic city located in the western part of Afghanistan, known for its beautiful architecture and Persian influences.</p>
+            </div>
+
+            <!-- Province: Mazar-e-Sharif -->
+            <div class="province" id="mazar">
+                <img src="Image/kundoz.jpg" alt="Mazar-e-Sharif">
+                <h3>Mazar-e-Sharif</h3>
+                <p>Mazar-e-Sharif is located in the northern part of Afghanistan and is famous for the Shrine of Hazrat Ali, a significant religious site.</p>
+            </div>
+
+            <!-- Province: Kandahar -->
+            <div class="province" id="kandahar">
+                <img src="Image/Mazar.jpg"Kandahar">
+                <h3>Kundoz</h3>
+                <p>Kandahar, located in southern Afghanistan, is the birthplace of the Taliban and is a center of Pashtun culture.</p>
+            </div>
+<!-- Province: Kabul -->
+<div class="province" id="kabul">
+    <img src="Image/Herat.jpg" alt="Kabul">
+    <h3>Kabul</h3>
+    <p>Kabul is the capital and largest city of Afghanistan. It is the political, cultural, and economic center of the country.</p>
+</div>
+
+<!-- Province: Herat -->
+<div class="province" id="herat">
+    <img src="Image/Kabul.jpg" alt="Herat">
+    <h3>Herat</h3>
+    <p>Herat is a historic city located in the western part of Afghanistan, known for its beautiful architecture and Persian influences.</p>
+</div>
+
+<!-- Province: Mazar-e-Sharif -->
+<div class="province" id="mazar">
+    <img src="Image/kundoz.jpg" alt="Mazar-e-Sharif">
+    <h3>Mazar-e-Sharif</h3>
+    <p>Mazar-e-Sharif is located in the northern part of Afghanistan and is famous for the Shrine of Hazrat Ali, a significant religious site.</p>
+</div>
+
+<!-- Province: Kandahar -->
+<div class="province" id="kandahar">
+    <img src="Image/Mazar.jpg"Kandahar">
+    <h3>Kundoz</h3>
+    <p>Kandahar, located in southern Afghanistan, is the birthplace of the Taliban and is a center of Pashtun culture.</p>
+</div>
+
+           
+
+        </div>
+  
+    </section>
+    <marquee behavior="scroll" direction="left" style="margin: 10px;">
+        <img src="Image/bam.jpg" alt="Afghanistan Flag"> &nbsp; &nbsp; &nbsp;
+        <img src="Image/bdk.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/Herat.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/Kabul.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/kundoz.jpg" alt="Afghanistan Flag"> &nbsp; &nbsp; &nbsp;
+        <img src="Image/kundoz.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/Mazar.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/Panj.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/par.jpg" alt="Afghanistan Flag"> &nbsp; &nbsp; &nbsp;
+        <img src="Image/par.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/bam.jpg" alt="Afghanistan Flag"> &nbsp; &nbsp; &nbsp;
+        <img src="Image/bdk.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/Herat.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/Kabul.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/kundoz.jpg" alt="Afghanistan Flag"> &nbsp; &nbsp; &nbsp;
+        <img src="Image/kundoz.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/Mazar.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/Panj.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        <img src="Image/par.jpg" alt="Afghanistan Flag"> &nbsp; &nbsp; &nbsp;
+        <img src="Image/par.jpg" alt="Afghanistan Flag">&nbsp; &nbsp; &nbsp;
+        
+    </marquee>
+    <!-- Footer with Contact Form -->
+    <footer>
+      
+
+        <!-- Contact Form (Inline) -->
+  
+
+        <p>   <strong> &copy;  All rights reserved. </strong> </p>
+        <p> <strong>Adress:</strong> Kabul, Charqala Wazir Habad</p>
+        <p> <strong>Phone Number:</strong> +93 (0) 798 678 987 | +93 (0) 767 678 657</p>
+       
+    </footer>
+
+</body>
+</html>

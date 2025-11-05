@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Afghanistan</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"> </script>
+   
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+
+        header {
+            background-color: #000000;
+            border-radius: 10px;
+            color: white;
+            padding: 10px;
+            margin: 10px;
+            text-align: left;
+        }
+        a{
+            color: #f8f9fa;
+            margin-left: 20px;
+        }
+
+      
+
+       
+        footer {
+            background-color: #1e90ff;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        body {
+          background-color: #f8f9fa;
+        }
+    
+        .contact-form {
+          max-width: 720px;
+          margin: 60px auto;
+          background: #fff;
+          padding: 40px;
+          border-radius: 20px;
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+    
+        .form-title {
+          text-align: center;
+          margin-bottom: 30px;
+        }
+    
+        .form-control:focus {
+          box-shadow: none;
+          border-color: #0d6efd;
+        }
+
+      
+
+    </style>
+</head>
+<body>
+
+    <!-- Header with background color and margin -->
+    <header>
+        <h4> <a href="index.html">Home</a> <a href="province.html">Province</a> <a href="Gallery.html">Gallery</a> </h4>
+
+        <!-- Navigation with Dropdown -->
+     
+    </header>
+    
+      <div class="container">
+        <form class="contact-form" method="post" action="#">
+          <div class="form-title">
+            <h2>Contact Us</h2>
+            <p class="text-muted">Fill out the form below to get in touch</p>
+          </div>
+    
+          <div class="mb-3">
+            <label for="name" class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="name" name="name" required />
+          </div>
+    
+          <div class="mb-3">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" class="form-control" id="email" name="email" required />
+          </div>
+    
+          <div class="mb-3">
+            <label for="phone" class="form-label">Phone Number</label>
+            <input type="tel" class="form-control" id="phone" name="phone" />
+          </div>
+    
+          <div class="mb-3">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" class="form-control" id="subject" name="subject" required />
+          </div>
+    
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+          </div>
+    
+          <div class="mb-3">
+            <label class="form-label d-block">Preferred Contact Method</label>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="contactMethod" id="contactEmail" value="email" required />
+              <label class="form-check-label" for="contactEmail">Email</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="contactMethod" id="contactPhone" value="phone" />
+              <label class="form-check-label" for="contactPhone">Phone</label>
+            </div>
+          </div>
+    
+          <div class="mb-4 form-check">
+            <input type="checkbox" class="form-check-input" id="terms" name="terms" required />
+            <label class="form-check-label" for="terms">
+              I agree to the <a href="#">terms and conditions</a>.
+            </label>
+          </div>
+    
+          <div class="d-grid">
+            <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+            <button type="submit" class="btn btn-success btn-lg">Clear</button>
+            <button type="submit" class="btn btn-danger btn-lg">Cancel</button>
+          </div>
+        </form>
+      </div>
+    
+    
+    
+
+
+    <!-- Footer with Contact Form -->
+    <footer>
+      
+
+        <!-- Contact Form (Inline) -->
+  
+
+        <p>   <strong> &copy;  All rights reserved. </strong> </p>
+        <p> <strong>Adress:</strong> Kabul, Charqala Wazir Habad</p>
+        <p> <strong>Phone Number:</strong> +93 (0) 798 678 987 | +93 (0) 767 678 657</p>
+       
+    </footer>
+
+</body>
+</html>
